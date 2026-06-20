@@ -1,0 +1,21 @@
+TABLERO "Proyecto TaskScript Completo" {
+    COLUMNA "Por Hacer" {
+        tarea: "Diseñar tabla de transiciones del AFD" [prioridad: ALTA, responsable: "Yovana", fecha_limite: 2026-05-03],
+        tarea: "Documentar expresión regular del lexer" [prioridad: MEDIA, responsable: "Carlos", fecha_limite: 2026-05-04],
+        tarea: "Crear casos de prueba válidos" [prioridad: BAJA, responsable: "Ana", fecha_limite: 2026-05-05],
+        tarea: "Revisar nombres de tokens" [prioridad: MEDIA, responsable: "Jorge", fecha_limite: 2026-05-06],
+    };
+
+    COLUMNA "En Progreso" {
+        tarea: "Implementar parser descendente recursivo" [prioridad: ALTA, responsable: "Yovana", fecha_limite: 2026-05-07],
+        tarea: "Generar árbol de derivación en DOT" [prioridad: ALTA, responsable: "Jorge", fecha_limite: 2026-05-08],
+        tarea: "Validar columnas permitidas" [prioridad: MEDIA, responsable: "Ana", fecha_limite: 2026-05-09],
+    };
+
+    COLUMNA "Completado" {
+        tarea: "Crear estructura inicial del proyecto" [prioridad: BAJA, responsable: "Carlos", fecha_limite: 2026-04-28],
+        tarea: "Diseñar modelo de tablero Kanban" [prioridad: MEDIA, responsable: "Yovana", fecha_limite: 2026-04-29],
+        tarea: "Configurar CMake en Qt Creator" [prioridad: BAJA, responsable: "Jorge", fecha_limite: 2026-04-30],
+        tarea: "Probar ejemplo simple" [prioridad: BAJA, responsable: "Ana", fecha_limite: 2026-05-01],
+    };
+};

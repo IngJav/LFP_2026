@@ -1,0 +1,5 @@
+TABLERO "Tablero Simple" {
+    COLUMNA "Pendiente" {
+        tarea: "Crear README" [prioridad: MEDIA, responsable: "Asher", fecha_limite: 2026-05-15],
+    };
+};

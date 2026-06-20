@@ -1,0 +1,24 @@
+HOSPITAL: "Hospital de Prueba con Errores" {
+PACIENTES {
+paciente: "Ana Lopez" [edad: 34, tipo_sangre: "O+", habitacion: 201],
+paciente: "Luis Gomez" [edad: xx, tipo_sangre: "A-", habitacion: 305],
+paciente: "Maria Garcia" [edad: 29, tipo_sangre: "X+", habitacion: 118],
+paciente: "Carlos Perez" [edad: 52, tipo_sangre: "AB-", habitacion 410]
+};
+MEDICOS {
+medico: "Dr. Perez" [especialidad: "CARDIOLOGIA", codigo: "MED-001"],
+medico: "Dra. Morales" [especialidad: "PEDIATRIAA", codigo: "MED-002"],
+medico: "Dr. Ruiz" [especialidad: "NEUROLOGIA", codigo: MED-003]
+};
+CITAS {
+cita: "Ana Lopez" con "Dr. Perez" [fecha: 2026-13-20, hora: 10:30],
+cita: "Luis Gomez" con "Dra. Morales" [fecha: 2026-03-21, hora: 25:00],
+cita: "Maria Garcia" "Dr. Ruiz" [fecha: 2026-03-22, hora: 09:15],
+cita: "Carlos Perez" con "Dr. Perez" [fecha: 2026-03-20, hora: 10:30]
+};
+DIAGNOSTICOS {
+diagnostico: "Ana Lopez" [condicion: "Hipertension", medicamento: "Losartan", dosis: "DIARIA"],
+diagnostico: "Luis Gomez" [condicion: "Fiebre", medicamento: "Paracetamol", dosis: "CADA_7_HORAS"],
+diagnostico: "Maria Garcia" [condicion: "Migraña", medicamento: "Ibuprofeno", dosis: "CADA_12_HORAS"
+};
+}
